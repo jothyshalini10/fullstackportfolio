@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Shalini A — Frontend Developer Portfolio</title>
+<meta name="description" content="Portfolio of Shalini A, an aspiring Frontend Developer and B.Tech AI &amp; Data Science student. React.js, JavaScript, HTML, CSS projects, certifications, and contact." />
+<meta name="author" content="Shalini A" />
+<meta name="keywords" content="Shalini A, Frontend Developer, React Developer, Portfolio, B.Tech AI, Data Science" />
+<meta property="og:title" content="Shalini A — Frontend Developer Portfolio" />
+<meta property="og:description" content="Aspiring Frontend Developer · React · JavaScript · HTML · CSS" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- THEME TOGGLE -->
+<button id="themeBtn" class="theme-btn" aria-label="Toggle theme" title="Toggle theme">
+  <svg class="ico-sun"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+  <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+</button>
+
+<!-- LOADER -->
+<div id="loader" class="loader"><div class="loader-ring"></div><div class="loader-text">Loading…</div></div>
+
+<!-- ANIMATED BG -->
+<div class="bg-orbs" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+  <div class="grid-mask"></div>
+</div>
+
+<!-- NAV -->
+<header class="nav glass">
+  <a href="#home" class="brand"><span class="brand-mark">SA</span><span class="brand-name">Shalini<i>.</i>dev</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#certs">Certs</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-left reveal">
+      <span class="eyebrow glass-chip">● Available for internships &amp; freelance</span>
+      <h1 class="title">
+        <span class="gradient-text">Shalini A</span><br/>
+        <span class="title-sub">Frontend Developer &amp; <br class="mob"/>AI Student</span>
+      </h1>
+      <p class="lead">
+        I build clean, responsive web interfaces with <b>React.js</b>, <b>JavaScript</b>,
+        and modern CSS — turning ideas into smooth, accessible user experiences.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects →</a>
+        <a href="Shalini_A_Resume.pdf" download class="btn btn-ghost">⬇ Download Resume</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>8.6</b><span>CGPA</span></div>
+        <div><b>1+</b><span>Internship</span></div>
+        <div><b>4+</b><span>Certifications</span></div>
+        <div><b>5+</b><span>Tech Stack</span></div>
+      </div>
+    </div>
+    <div class="hero-right reveal">
+      <div class="avatar-card glass">
+        <div class="avatar">
+          <div class="avatar-init">SA</div>
+          <span class="status-dot"></span>
+        </div>
+        <div class="avatar-info">
+          <h3>Shalini A</h3>
+          <p>Frontend Developer</p>
+          <div class="avatar-tags">
+            <span>React.js</span><span>JavaScript</span><span>UI/UX</span>
+          </div>
+        </div>
+        <div class="terminal">
+<pre><span class="t-p">~/shalini</span><span class="t-c">$</span> whoami
+<span class="t-o">Frontend Developer · B.Tech AI &amp; DS</span>
+<span class="t-p">~/shalini</span><span class="t-c">$</span> cat stack.json
+<span class="t-o">["React","JS","HTML","CSS","Python","C++"]</span>
+<span class="t-p">~/shalini</span><span class="t-c">$</span> status
+<span class="t-g">● open to work</span><span class="t-cur">▍</span></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">01 · About</span>
+    <h2>Who I am</h2>
+    <p>A passionate learner shaping a career at the intersection of design and code.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-text glass reveal">
+      <p>
+        I'm <b>Shalini A</b>, an aspiring <b>Frontend Developer</b> currently pursuing
+        <b>B.Tech in Artificial Intelligence &amp; Data Science</b> at <b>Jaya Sakthi
+        Engineering College</b>. I love crafting responsive, accessible interfaces and
+        learning new web technologies every week.
+      </p>
+      <p>
+        Through my React internship at <b>Wiztech Automation Solutions</b> and several
+        academic projects, I've built dashboards, multi-language forms, and reusable
+        UI components — always with a focus on clean code and great UX.
+      </p>
+      <div class="about-meta">
+        <div><span>📍 Location</span><b>Tamil Nadu, India</b></div>
+        <div><span>🎓 Degree</span><b>B.Tech AI &amp; DS</b></div>
+        <div><span>📅 Year</span><b>2024 – Present</b></div>
+        <div><span>💼 Status</span><b>Open to work</b></div>
+      </div>
+    </div>
+    <div class="about-cards">
+      <div class="info-card glass reveal">
+        <div class="ic-ico">🎯</div>
+        <h4>Mission</h4>
+        <p>Build digital experiences that feel effortless and look beautiful on every device.</p>
+      </div>
+      <div class="info-card glass reveal">
+        <div class="ic-ico">🚀</div>
+        <h4>Focus</h4>
+        <p>React, modern JS, component architecture, accessibility, and clean design systems.</p>
+      </div>
+      <div class="info-card glass reveal">
+        <div class="ic-ico">🌱</div>
+        <h4>Learning</h4>
+        <p>TypeScript, Next.js, Tailwind, Node.js, and the MERN stack.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">02 · Skills</span>
+    <h2>Tech I work with</h2>
+    <p>Languages, frameworks, and tools I use to ship.</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-cat glass reveal">
+      <h4>💻 Languages</h4>
+      <div class="skill-bars">
+        <div class="bar"><span>JavaScript</span><i style="--w:85%"></i></div>
+        <div class="bar"><span>Python</span><i style="--w:80%"></i></div>
+        <div class="bar"><span>C++</span><i style="--w:75%"></i></div>
+        <div class="bar"><span>C</span><i style="--w:75%"></i></div>
+      </div>
+    </div>
+    <div class="skill-cat glass reveal">
+      <h4>🌐 Web</h4>
+      <div class="skill-bars">
+        <div class="bar"><span>React.js</span><i style="--w:80%"></i></div>
+        <div class="bar"><span>HTML5</span><i style="--w:92%"></i></div>
+        <div class="bar"><span>CSS3</span><i style="--w:88%"></i></div>
+        <div class="bar"><span>Responsive Design</span><i style="--w:85%"></i></div>
+      </div>
+    </div>
+    <div class="skill-cat glass reveal">
+      <h4>🛠 Tools</h4>
+      <div class="skill-bars">
+        <div class="bar"><span>VS Code</span><i style="--w:95%"></i></div>
+        <div class="bar"><span>Git</span><i style="--w:80%"></i></div>
+        <div class="bar"><span>GitHub</span><i style="--w:80%"></i></div>
+        <div class="bar"><span>html2pdf.js</span><i style="--w:78%"></i></div>
+      </div>
+    </div>
+    <div class="skill-cat glass reveal">
+      <h4>🤝 Soft Skills</h4>
+      <div class="skill-pills">
+        <span>Teamwork</span><span>Communication</span><span>Problem Solving</span>
+        <span>Adaptability</span><span>Time Management</span><span>Learning Mindset</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">03 · Experience</span>
+    <h2>Where I've worked</h2>
+    <p>Internships and roles that shaped my craft.</p>
+  </div>
+  <div class="timeline">
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-card glass">
+        <div class="t-head">
+          <div>
+            <h3>React Frontend Developer Intern</h3>
+            <p class="t-org">Wiztech Automation Solutions</p>
+          </div>
+          <span class="t-date">Jul 2025</span>
+        </div>
+        <ul>
+          <li>Developed responsive UI components using <b>React.js</b>.</li>
+          <li>Assisted in building a <b>dashboard application</b> under senior guidance.</li>
+          <li>Applied <b>component-based architecture</b> and frontend best practices.</li>
+          <li>Collaborated with the team to ship user-facing features.</li>
+        </ul>
+        <div class="t-tags">
+          <span>React.js</span><span>JavaScript</span><span>Dashboards</span><span>Teamwork</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-card glass">
+        <div class="t-head">
+          <div>
+            <h3>B.Tech — Artificial Intelligence &amp; Data Science</h3>
+            <p class="t-org">Jaya Sakthi Engineering College</p>
+          </div>
+          <span class="t-date">2024 – Present</span>
+        </div>
+        <p>Pursuing my undergraduate degree with a <b>CGPA of 8.6/10</b>, building strong fundamentals in data structures, algorithms, AI, and web development.</p>
+        <div class="t-tags">
+          <span>AI</span><span>Data Science</span><span>CGPA 8.6</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">04 · Projects</span>
+    <h2>Things I've built</h2>
+    <p>Selected work — search and filter by technology.</p>
+  </div>
+
+  <div class="proj-toolbar glass reveal">
+    <input id="projSearch" type="search" placeholder="🔍 Search projects…" />
+    <div class="filters" id="projFilters">
+      <button class="chip active" data-f="all">All</button>
+      <button class="chip" data-f="react">React</button>
+      <button class="chip" data-f="javascript">JavaScript</button>
+      <button class="chip" data-f="html">HTML/CSS</button>
+      <button class="chip" data-f="featured">★ Featured</button>
+    </div>
+  </div>
+
+  <div class="proj-grid" id="projGrid">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">05 · Certifications</span>
+    <h2>Credentials &amp; achievements</h2>
+    <p>Validated learning from internships and online platforms.</p>
+  </div>
+  <div class="cert-grid">
+    <div class="cert glass reveal">
+      <div class="cert-badge">🏆</div>
+      <h4>React Frontend Developer Internship</h4>
+      <p>Wiztech Automation Solutions</p>
+      <span class="cert-year">2025</span>
+    </div>
+    <div class="cert glass reveal">
+      <div class="cert-badge">📘</div>
+      <h4>Introduction to Front-End Development</h4>
+      <p>Simplilearn SkillUp</p>
+      <span class="cert-year">2024</span>
+    </div>
+    <div class="cert glass reveal">
+      <div class="cert-badge">💻</div>
+      <h4>C Programming (O Grade)</h4>
+      <p>Aru. Sankar Industrial School</p>
+      <span class="cert-year">2024</span>
+    </div>
+    <div class="cert glass reveal">
+      <div class="cert-badge">⚙️</div>
+      <h4>C++ Programming (O Grade)</h4>
+      <p>Aru. Sankar Industrial School</p>
+      <span class="cert-year">2024</span>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">06 · Resume</span>
+    <h2>My resume</h2>
+    <p>Preview below or download a copy.</p>
+  </div>
+  <div class="resume-wrap glass reveal">
+    <div class="resume-actions">
+      <a href="Shalini_A_Resume.pdf" download class="btn btn-primary">⬇ Download PDF</a>
+      <a href="Shalini_A_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">↗ Open in new tab</a>
+    </div>
+    <iframe src="Shalini_A_Resume.pdf#view=FitH" title="Shalini A Resume" class="resume-frame"></iframe>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="section-head reveal">
+    <span class="kicker">07 · Contact</span>
+    <h2>Let's build something</h2>
+    <p>Internship offers, project ideas, or a friendly hello — my inbox is open.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info glass reveal">
+      <h3>Get in touch</h3>
+      <a href="/cdn-cgi/l/email-protection#2c5f444d4045424546435844551e1b6c4b414d4540024f4341" class="ci-row">
+        <span class="ci-ico">✉️</span>
+        <div><b>Email</b><p><span class="__cf_email__" data-cfemail="05766d64696c6b6c6f6a716d7c3732456268646c692b666a68">[email&#160;protected]</span></p></div>
+      </a>
+      <a href="tel:+916379054447" class="ci-row">
+        <span class="ci-ico">📱</span>
+        <div><b>Phone</b><p>+91 63790 54447</p></div>
+      </a>
+      <a href="https://github.com/jothyshalini10" target="_blank" rel="noopener" class="ci-row">
+        <span class="ci-ico">🐙</span>
+        <div><b>GitHub</b><p>github.com/jothyshalini10</p></div>
+      </a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener" class="ci-row">
+        <span class="ci-ico">💼</span>
+        <div><b>LinkedIn</b><p>Connect with me</p></div>
+      </a>
+      <div class="visitor glass-inset">
+        <span>👀 Visitors</span><b id="visitorCount">—</b>
+      </div>
+    </div>
+
+    <form class="contact-form glass reveal" id="contactForm" novalidate>
+      <div class="row">
+        <label>Name<input name="name" type="text" required placeholder="Your name" /></label>
+        <label>Email<input name="email" type="email" required placeholder="you@example.com" /></label>
+      </div>
+      <label>Subject<input name="subject" type="text" required placeholder="What's this about?" /></label>
+      <label>Message<textarea name="message" rows="5" required placeholder="Tell me about your project…"></textarea></label>
+      <button type="submit" class="btn btn-primary">Send Message →</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="foot-inner">
+    <div>
+      <span class="brand-mark">SA</span>
+      <p>© <span id="yr"></span> Shalini A. Crafted with React-style love &amp; lots of ☕.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+</body>
+</html>
